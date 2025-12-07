@@ -1,0 +1,75 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36" version="27.1.5">
+  <diagram name="Page-1" id="FBdoWG1BIvPb5rmnC4x4">
+    <mxGraphModel dx="1042" dy="658" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-3" target="EDs3ILCcIGQLIJKgxHFb-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.49;entryY=0.056;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-3" target="EDs3ILCcIGQLIJKgxHFb-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-3" target="EDs3ILCcIGQLIJKgxHFb-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-3" target="EDs3ILCcIGQLIJKgxHFb-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-3" value="Amazon S3" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.s3;" vertex="1" parent="1">
+          <mxGeometry x="110" y="314" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-4" value="Streaming alerts for&amp;nbsp;&lt;div&gt;engagement logs to detect inactivity&amp;nbsp;&lt;/div&gt;" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/analytics/Azure_Databricks.svg;" vertex="1" parent="1">
+          <mxGeometry x="267.2" y="222" width="62.8" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-9" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/power_platform/PowerBI.svg;" vertex="1" parent="1">
+          <mxGeometry x="620" y="450" width="51" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-10" value="Sending alerts&amp;nbsp;" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sns;" vertex="1" parent="1">
+          <mxGeometry x="470" y="140" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-4" target="EDs3ILCcIGQLIJKgxHFb-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-12" target="EDs3ILCcIGQLIJKgxHFb-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-12" value="Batch metrics #1&lt;div&gt;Total customers&lt;/div&gt;" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/analytics/Azure_Databricks.svg;" vertex="1" parent="1">
+          <mxGeometry x="79.99999999999999" y="490" width="62.8" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-13" target="EDs3ILCcIGQLIJKgxHFb-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-13" value="Batch metrics #2&lt;div&gt;Total paid subscribers&lt;/div&gt;&lt;div&gt;&amp;nbsp;and % of paid subscribers&lt;/div&gt;" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/analytics/Azure_Databricks.svg;" vertex="1" parent="1">
+          <mxGeometry x="420" y="490" width="62.8" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-14" target="EDs3ILCcIGQLIJKgxHFb-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-14" value="Batch metrics #3&lt;div&gt;Total revenue by year&lt;/div&gt;&lt;div&gt;&amp;amp; payment type&lt;/div&gt;" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/analytics/Azure_Databricks.svg;" vertex="1" parent="1">
+          <mxGeometry x="245.2" y="490" width="62.8" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-18" value="Customers.csv" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.s3;" vertex="1" parent="1">
+          <mxGeometry x="71.4" y="620" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-19" value="Revenue.csv" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.s3;" vertex="1" parent="1">
+          <mxGeometry x="236.6" y="700" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-20" target="EDs3ILCcIGQLIJKgxHFb-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-20" value="Subscribers.csv" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.s3;" vertex="1" parent="1">
+          <mxGeometry x="411.4" y="770" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.024;entryY=0.691;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-19" target="EDs3ILCcIGQLIJKgxHFb-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EDs3ILCcIGQLIJKgxHFb-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.918;entryY=0.879;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="EDs3ILCcIGQLIJKgxHFb-18" target="EDs3ILCcIGQLIJKgxHFb-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
